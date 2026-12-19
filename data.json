@@ -1,9 +1,9 @@
 {
-  "asOf": "2026.12.19 22:26 기준",
+  "asOf": "2026.12.20 02:44 기준",
   "weather": {
-    "temp": "-4°C",
-    "desc": "구름 조금 ⛅",
-    "note": "최저 -6° / 최고 1° · 강수확률 0%"
+    "temp": "-6°C",
+    "desc": "흐림 ☁️",
+    "note": "최저 -7° / 최고 2° · 강수확률 2%"
   },
   "market": [
     {
@@ -14,16 +14,16 @@
   ],
   "ent": [
     "박서진, KBS 연예대상 40주년 초대장 들고 환한 미소 - 전남일보|진일보",
+    "(사)한국연예예술인협회 화성지부, 지역 상생과 음악의 향수 진동한 2026년 송년회 성료 - 경기핫타임뉴스",
     "미스터트롯4 10.6% 출발…상처가 깊이가 된 무대 - OBC 뉴스",
-    "한국연예예술인협회 화성지부, 지역 상생과 음악의 향수 진동한 2026년 송년회 성료 - 경기핫타임뉴스",
-    "장재인, 직접 작사한 ‘사랑이 온다’ OST ‘눈빛’ 발매 - 메디컬투데이",
-    "베스티 ‘KBS 가요대축제’, ‘연애의 조건’으로 무대 장악력 입증 - 지피코리아"
+    "베스티 ‘KBS 가요대축제’, ‘연애의 조건’으로 무대 장악력 입증 - 지피코리아",
+    "장재인, 직접 작사한 ‘사랑이 온다’ OST ‘눈빛’ 발매 - 메디컬투데이"
   ],
   "lol": [
     "‘페이커’ 이상혁, 10년 만에 부활한 e스포츠 대상서 최고상 수상 - 뉴스아이이에스",
-    "쵸비 정지훈, 2026 LCK 올해의 선수 첫 수상 - 재경일보",
+    "T1 Top the Ranking of the Most-Watched Esports Teams in 2026 - Sheep Esports",
+    "KT서 새 도전 나선 ‘켈린’ 김형규 “우승하고 싶어서 왔다” [쿠키인터뷰] - 쿠키뉴스",
     "UKIC becomes the official UK and Ireland League of Legends ERL from 2027 - Sheep Esports",
-    "리그 오브 레전드 AI 플레이 공개, 라이엇은 부정행위 방어책 언급 - games.gg",
-    "Callme joins GAM Esports ahead of 2027 LCP season - Sheep Esports"
+    "Invictus Gaming welcomes Zika, Elk, and head coach BigWei ahead of 2027 LPL season - Sheep Esports"
   ]
 }
